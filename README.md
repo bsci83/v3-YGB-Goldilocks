@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# YourGreenBook V3 - The Goldilocks Rebuild
 
-## Getting Started
+A clean, focused rebuild of the YourGreenBook Black Business Directory using the Goldilocks Framework.
 
-First, run the development server:
+## 🎯 Project Status
+- **Files**: 21 source files (under 50 limit ✅)
+- **Lines**: ~1,500 total (under 8,000 limit ✅)
+- **Goldilocks Score**: 85/100 ⭐
+- **Status**: Ready for initial deployment
+- **Repository**: https://github.com/bsci83/v3-YGB-Goldilocks
+
+## 🚀 Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# or use the helper script to avoid "2" issue:
+./dev.sh
+
+# Check project health
+./goldilocks-check.sh
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📊 The Goldilocks Framework
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project follows strict file and complexity limits:
+- Maximum 50 files
+- Maximum 200 lines per file
+- Zero 'any' types
+- Ship weekly
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+See `THE-GOLDILOCKS-FRAMEWORK.md` for full methodology.
 
-## Learn More
+## 🏗️ Tech Stack
+- Next.js 14 (App Router)
+- TypeScript (strict mode)
+- Tailwind CSS
+- Supabase (Database + Auth)
 
-To learn more about Next.js, take a look at the following resources:
+## 📁 Project Structure
+```
+src/
+├── app/          # Next.js app routes
+├── components/   # Reusable components
+├── lib/          # Utilities and helpers
+└── server/       # API and backend (coming soon)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Git Setup
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To push to GitHub, you'll need to set up authentication:
 
-## Deploy on Vercel
+```bash
+# Option 1: Use GitHub CLI (recommended)
+gh auth login
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Option 2: Use Personal Access Token
+# Create token at: https://github.com/settings/tokens
+# Then push with:
+git push https://<token>@github.com/bsci83/v3-YGB-Goldilocks.git main
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Option 3: Set up SSH key
+# Follow: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+```
+
+## 🚢 Deployment
+
+The easiest way to deploy is using Vercel:
+
+1. Push code to GitHub (see Git Setup above)
+2. Visit [Vercel](https://vercel.com/new)
+3. Import the GitHub repository
+4. Deploy with default settings
+
+## 📈 Next Steps
+
+Week 1 Goals:
+- [x] Initial setup with Next.js
+- [x] Business directory page
+- [x] Business detail pages
+- [ ] Connect to Supabase
+- [ ] Add search functionality
+- [ ] Deploy to production
+
+See `CLAUDE.md` for complete roadmap.
